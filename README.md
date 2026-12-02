@@ -55,12 +55,6 @@ Driven by data. Powered by innovation. Focused on the future.
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Fionna-NS&layout=compact&theme=tokyonight&title_color=a0182f&icon_color=a0182f&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=Fionna-NS&bg_color=00000000&color=a0182f&line=a0182f&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
 ### 💭 Dev Quote
 
 <p align="center">
