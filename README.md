@@ -20,7 +20,7 @@ I turn messy data into clear recommendations. I trained through the PLP Data Ana
 - [Duka sales and agent-data cleanup](https://github.com/Fionna-NS/-plp-da-a3-duka-sales-and-agent-cleanup): a reusable pandas cleaning pipeline and an Excel branch summary
 - [Rainfall planting advisory](https://github.com/Fionna-NS/-plp-da-a2-rainfall-advisory): NumPy analysis of five Kenyan counties
 - [Gikomba stall analysis](https://github.com/Fionna-NS/plp-da-a1-gikomba-stall-analysis): core-Python sales analysis for a market stall
--[PesaPap Growth Analytics (SQL and KPIs)](https://github.com/Fionna-NS/plp-da-a7-pesapap-growth-analytics) SQL queries, KPI scorecard, cohorts and an A/B test
+- [PesaPap Growth Analytics (SQL and KPIs)](https://github.com/Fionna-NS/plp-da-a7-pesapap-growth-analytics) SQL queries, KPI scorecard, cohorts and an A/B test
 ## Skills
 
 **Languages and libraries:** Python, SQL, pandas, NumPy, matplotlib, seaborn, statsmodels
