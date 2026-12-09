@@ -16,11 +16,11 @@ I turn messy data into clear recommendations. I trained through the PLP Data Ana
 
 ## What else I've built
 
-- [Student performance EDA and Duka board report](https://github.com/YOUR-USERNAME/plp-da-a4-student-eda-and-board-report): exploratory analysis, a one-page board report and a Looker Studio dashboard
-- [Duka sales and agent-data cleanup](https://github.com/YOUR-USERNAME/plp-da-a3-duka-sales-and-agent-cleanup): a reusable pandas cleaning pipeline and an Excel branch summary
-- [Rainfall planting advisory](https://github.com/YOUR-USERNAME/plp-da-a2-rainfall-advisory): NumPy analysis of five Kenyan counties
-- [Gikomba stall analysis](https://github.com/YOUR-USERNAME/plp-da-a1-gikomba-stall-analysis): core-Python sales analysis for a market stall
-
+- [Student performance EDA and Duka board report](https://github.com/Fionna-NS/plp-da-a4-student-eda-and-board-report): exploratory analysis, a one-page board report and a Looker Studio dashboard
+- [Duka sales and agent-data cleanup](https://github.com/Fionna-NS/-plp-da-a3-duka-sales-and-agent-cleanup): a reusable pandas cleaning pipeline and an Excel branch summary
+- [Rainfall planting advisory](https://github.com/Fionna-NS/-plp-da-a2-rainfall-advisory): NumPy analysis of five Kenyan counties
+- [Gikomba stall analysis](https://github.com/Fionna-NS/plp-da-a1-gikomba-stall-analysis): core-Python sales analysis for a market stall
+-[PesaPap Growth Analytics (SQL and KPIs)](https://github.com/Fionna-NS/plp-da-a7-pesapap-growth-analytics) SQL queries, KPI scorecard, cohorts and an A/B test
 ## Skills
 
 **Languages and libraries:** Python, SQL, pandas, NumPy, matplotlib, seaborn, statsmodels
@@ -30,5 +30,5 @@ I turn messy data into clear recommendations. I trained through the PLP Data Ana
 ## Connect
 
 - LinkedIn: [www.linkedin.com/in/fionna-sibora-413612430]
-- Career pack: [plp-da-career-pack](https://github.com/YOUR-USERNAME/plp-da-career-pack)
+- Career pack: [plp-da-career-pack](https://github.com/Fionna-NS/plp-da-career-pack)
 - Email: [fionnasibora1@gmail.com]
